@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Projects | Omar Altahan</title>
+  <meta name="description" content="Four engineering case studies by Omar Altahan: Ribbi, wind-up shaft design, reverse engineering and an ECG heartbeat detector.">
+  <meta name="theme-color" content="#122638">
+  <link rel="canonical" href="https://oaltahan1.github.io/projects.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Engineering Projects | Omar Altahan">
+  <meta property="og:description" content="Prototype development, precision engineering drawings, SOLIDWORKS assembly and ECG detector validation.">
+  <meta property="og:url" content="https://oaltahan1.github.io/projects.html">
+  <meta property="og:image" content="https://oaltahan1.github.io/portfolio-preview.jpg">
+  <meta property="og:image:alt" content="Omar Altahan’s engineering portfolio featuring Ribbi, a mechanical assembly and ECG signal analysis">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">OA</span><span>Omar Altahan</span></a>
+      <nav aria-label="Main navigation">
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="./#about">About</a>
+        <a href="./#experience">Experience</a>
+        <a href="./#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="case-hero" aria-labelledby="page-heading">
+      <div class="wrap">
+        <a class="text-link" href="./#projects">← Portfolio overview</a>
+        <h1 id="page-heading">Engineering projects</h1>
+        <nav class="jump-links" aria-label="Jump to project">
+          <a href="#ribbi">Ribbi</a>
+          <a href="#shaft">Wind-up shaft</a>
+          <a href="#assembly">Mechanical assembly</a>
+          <a href="#ecg">ECG &amp; HRV</a>
+        </nav>
+      </div>
+    </section>
+
+    <article id="ribbi" class="wrap section case" aria-labelledby="ribbi-heading">
+      <div class="case-heading">
+        <p class="eyebrow">ENGG*2100 · Fall 2026 · Team project</p>
+        <h2 id="ribbi-heading">Ribbi, a wind-up frog</h2>
+        <p>Our team designed a hand-assembled toy that fit inside a Kinder Maxi-sized capsule. A coiled spring drove a cam that moved the frog’s lower jaw.</p>
+      </div>
+      <div class="case-grid">
+        <figure class="evidence">
+          <a href="ribbi-prototype.jpg" aria-label="Open the full Ribbi prototype photograph"><img src="ribbi-prototype.jpg" alt="Green 3D-printed frog prototype with the wind-up key, release button and lower jaw labelled" width="1095" height="768" loading="lazy"></a>
+          <figcaption>Physical prototype with the spring-driven jaw.</figcaption>
+        </figure>
+        <figure class="evidence">
+          <a href="ribbi-exploded.png" aria-label="Open the full Ribbi exploded view"><img src="ribbi-exploded.png" alt="Exploded CAD view of Ribbi showing the shell, jaw, release button and wind-up shaft" width="936" height="768" loading="lazy"></a>
+          <figcaption>Team CAD assembly showing the 3D-printed parts and mechanism.</figcaption>
+        </figure>
+      </div>
+      <div class="contribution">
+        <h3>My contributions</h3>
+        <p>I led team coordination and prototype assembly, designed the wind-up shaft, and coordinated 3D printing and testing.</p>
+        <a class="text-link" href="#shaft">See the shaft design <span aria-hidden="true">↓</span></a>
+      </div>
+    </article>
+
+    <div class="tint">
+      <article id="shaft" class="wrap section case" aria-labelledby="shaft-heading">
+        <div class="case-heading">
+          <p class="eyebrow">Ribbi subsystem · Individual design · SOLIDWORKS</p>
+          <h2 id="shaft-heading">Wind-up shaft from sketch to CAD</h2>
+          <p>I designed and modelled the integrated shaft, key, ratchet and cam. Turning the key winds the spring. The ratchet holds it until release, then the cam converts shaft rotation into jaw motion.</p>
+        </div>
+        <div class="case-grid shaft-grid">
+          <figure class="evidence">
+            <a href="shaft-sketch.jpg" aria-label="Open Omar Altahan’s original shaft sketch"><img src="shaft-sketch.jpg" alt="Omar Altahan’s hand-drawn wind-up shaft sketch showing early dimensions and spring plates" width="1072" height="672" loading="lazy"></a>
+            <figcaption>Original hand sketch by Omar Altahan.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <a href="shaft-cad.png" aria-label="Open the final SOLIDWORKS shaft model"><img src="shaft-cad.png" alt="Isometric SOLIDWORKS model of the integrated key, shaft, ratchet and cam" width="848" height="576" loading="lazy"></a>
+            <figcaption>Final SOLIDWORKS component model.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <a href="shaft-drawing.png" aria-label="Open the full dimensioned wind-up shaft drawing"><img src="shaft-drawing.png" alt="Dimensioned team drawing FA-007 with orthographic, section, detail and isometric views" width="1568" height="1136" loading="lazy"></a>
+            <figcaption>Released team drawing FA-007. The title block credits Daniel Pintea.</figcaption>
+          </figure>
+        </div>
+      </article>
+    </div>
+
+    <article id="assembly" class="wrap section case" aria-labelledby="assembly-heading">
+      <div class="case-heading">
+        <p class="eyebrow">ENGG*2100 · Fall 2026 · SOLIDWORKS</p>
+        <h2 id="assembly-heading">Reverse engineering &amp; mechanical assembly</h2>
+        <p>I reverse-engineered and modelled components A16, B22 and B9, produced their dimensioned third-angle drawings, integrated all team models into the complete assembly and created the assembly animation.</p>
+      </div>
+      <dl class="metrics">
+        <div><dt>Total parts</dt><dd>84</dd></div>
+        <div><dt>Unique parts</dt><dd>47</dd></div>
+        <div><dt>Individual component models</dt><dd>3</dd></div>
+        <div><dt>Feature-specific tolerance</dt><dd>±0.05 mm</dd></div>
+      </dl>
+      <div class="case-grid">
+        <figure class="evidence">
+          <a href="assembly.jpg" aria-label="Open the full assembled SOLIDWORKS view"><img src="assembly.jpg" alt="Assembled blue and yellow reverse-engineered mechanical model in SOLIDWORKS" width="1464" height="796" loading="lazy"></a>
+          <figcaption>Team model that I integrated in SOLIDWORKS.</figcaption>
+        </figure>
+        <figure class="evidence">
+          <a href="assembly-exploded.jpg" aria-label="Open the full exploded SOLIDWORKS view"><img src="assembly-exploded.jpg" alt="Exploded mechanical assembly with blue and yellow parts separated along the assembly path" width="1476" height="520" loading="lazy"></a>
+          <figcaption>Exploded-view still from my assembly animation.</figcaption>
+        </figure>
+      </div>
+      <h3 class="subheading">Component drawings</h3>
+      <div class="drawing-grid">
+        <figure class="evidence">
+          <a href="drawing-a16.png" aria-label="Open A16 drawing at full resolution"><img src="drawing-a16.png" alt="A16 third-angle engineering drawing with top, front, right and isometric views" width="1126" height="1652" loading="lazy"></a>
+          <figcaption>A16 · 61.09 mm overall length</figcaption>
+        </figure>
+        <figure class="evidence">
+          <a href="drawing-b22.png" aria-label="Open B22 drawing at full resolution"><img src="drawing-b22.png" alt="B22 third-angle engineering drawing showing a pocket and locating features" width="1126" height="1652" loading="lazy"></a>
+          <figcaption>B22 · 28.50 mm overall length</figcaption>
+        </figure>
+        <figure class="evidence">
+          <a href="drawing-b9.png" aria-label="Open B9 drawing at full resolution"><img src="drawing-b9.png" alt="B9 third-angle engineering drawing showing the angled link and hole dimensions" width="1126" height="1652" loading="lazy"></a>
+          <figcaption>B9 · 49.31 mm overall length</figcaption>
+        </figure>
+      </div>
+      <h3 class="subheading" id="animation-heading">Assembly animation</h3>
+      <figure class="animation">
+        <video aria-labelledby="animation-heading" controls playsinline preload="none" width="1440" height="504" poster="assembly-exploded.jpg">
+          <source src="assembly-animation.mp4" type="video/mp4">
+          <a href="assembly-animation.mp4">Open assembly animation (MP4)</a>
+        </video>
+        <figcaption>Exploded-view sequence showing how components fit together.</figcaption>
+      </figure>
+    </article>
+
+    <div class="tint">
+      <article id="ecg" class="wrap section case" aria-labelledby="ecg-heading">
+        <div class="case-heading">
+          <p class="eyebrow">Independent biomedical engineering project · Python</p>
+          <h2 id="ecg-heading">ECG heartbeat detection &amp; HRV</h2>
+          <p>I built a Python pipeline that band-pass filters ECG signals, enhances QRS complexes and detects R-peaks. The R-peak timestamps give RR intervals for heart-rate and heart-rate variability (HRV) analysis.</p>
+        </div>
+        <dl class="metrics">
+          <div><dt>Sensitivity</dt><dd>97.41%</dd></div>
+          <div><dt>Precision</dt><dd>98.26%</dd></div>
+          <div><dt>F1 score</dt><dd>97.83%</dd></div>
+          <div><dt>Verification requirements passed</dt><dd>9/9</dd></div>
+        </dl>
+        <div class="case-grid">
+          <figure class="evidence">
+            <a href="ecg-r-peaks.png" aria-label="Open the full ECG R-peak plot"><img src="ecg-r-peaks.png" alt="Filtered ECG from MIT-BIH Record 100 with markers at detected R-peaks" width="1476" height="636" loading="lazy"></a>
+            <figcaption>Detected R-peaks on filtered ECG from Record 100.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <a href="ecg-validation.png" aria-label="Open the full ECG validation chart"><img src="ecg-validation.png" alt="Bar chart comparing sensitivity, precision and F1 score across five MIT-BIH records" width="1424" height="748" loading="lazy"></a>
+            <figcaption>Final detector performance across five records.</figcaption>
+          </figure>
+        </div>
+        <div class="contribution">
+          <h3>Validation</h3>
+          <p>I redesigned the detection threshold after analysing missed and extra detections. I then compared results with expert annotations on five 60-second segments from the MIT-BIH Arrhythmia Database. After excluding annotated ventricular flutter intervals, 284.5 seconds were evaluable for beat-by-beat scoring.</p>
+          <p class="muted">Engineering demonstration. Clinical diagnostic use falls outside the validation scope.</p>
+          <a class="button button-dark" href="https://github.com/oaltahan1/ecg-heartbeat-analysis">View code and results on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><a href="./#projects">← Portfolio overview</a><a href="./#contact">Contact Omar <span aria-hidden="true">↗</span></a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+  </footer>
+</body>
+</html>
