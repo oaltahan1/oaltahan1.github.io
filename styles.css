@@ -72,8 +72,8 @@ h3 { font-size: 1.22rem; letter-spacing: -.024em; }
 .hero-image { display: block; height: clamp(5rem, 8.2vw, 7.2rem); background: #eef3f5; overflow: hidden; }
 .hero-image-assembly { height: clamp(10rem, 15.5vw, 15rem); }
 .hero-image img { width: 100%; height: 100%; object-fit: contain; }
-.hero-image-assembly img, .hero-image-ribbi img { object-fit: cover; }
-.hero-image-ribbi img { object-position: center 54%; }
+.hero-image-assembly img { object-fit: cover; }
+.hero-image-ribbi { background: #e2ddd4; }
 .hero-image-ecg img { padding: .35rem; }
 .hero-caption { display: flex; align-items: center; justify-content: space-between; gap: .35rem; padding: .52rem .72rem; font-size: .8rem; font-weight: 620; }
 .hero-caption span { color: var(--mint); }
